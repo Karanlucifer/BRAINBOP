@@ -1,0 +1,121 @@
+
+<html>
+
+<head>
+    <title>Quiz Website</title>
+   
+    <style>
+        body {
+            background-image: url("bg.jpg");
+            background-repeat: no-repeat;
+            background-color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin: 30px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        h2 {
+            color: green;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .container { 
+            font-size: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+        }
+
+        button {
+            background-color: lightblue;
+            padding: 8px;
+            border: 1px solid black;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Quiz Website</h1>
+
+    <p><mark>This is a simple quiz website. Answer the following questions.</mark></p>
+
+    <div class="container">
+        <h2>Question 1</h2>
+        <b><p>1. What is the full form of HTML?</p></b>
+        <button class="correct">Hyper Text Markup Language</button><br><br>
+        <button class="wrong">High Text Machine Language</button><br><br>
+        <button class="wrong">Hyper Tool Markup Language</button><br><br>
+        <button class="wrong">None of these</button><br><br>
+
+        <h2>Question 2</h2>
+        <b><p>2. Who is Tamil Nadu Present Cheif Minister?</p></b>
+        <button class="correct">C.Joseph Vijay</button><br><br>
+        <button class="wrong">Ajith</button><br><br>
+        <button class="wrong">Kamal</button><br><br>
+        <button class="wrong">None of these</button><br><br>
+
+        <h2>Question 3</h2>
+        <b><p>3. What gas does humans respire?</p></b>
+        <button class="correct">Oxygen</button><br><br>
+        <button class="wrong">Hydrogen</button><br><br>
+        <button class="wrong">Nitrogen</button><br><br>
+        <button class="wrong">Boron</button><br><br>
+
+        <h2>Question 4</h2>
+        <b><p>4. What is the Capital of India</p></b>
+        <button class="correct">Delhi</button><br><br>
+        <button class="wrong">Mumbai</button><br><br>
+        <button class="wrong">Tamil Nadu</button><br><br>
+        <button class="wrong">Karnataka</button><br><br>
+
+        <h2>Question 5</h2>
+        <b><p>5. Who is The Father of our Nation?</p></b>
+        <button class="correct">Gandhi</button><br><br>
+        <button class="wrong">Nehru</button><br><br>
+        <button class="wrong">Nethaji</button><br><br>
+        <button class="wrong">Shakespear</button><br><br>
+
+        <h2>Question 6</h2>
+        <b><p>6. What is the Highest Grossing Movie Of All Time?</p></b>
+        <button class="wrong">Avengers Endgame Encore</button><br><br>
+        <button class="correct">Avatar</button><br><br>
+        <button class="wrong">Titanic</button><br><br>
+        <button class="wrong">Spider Man Brand New Day</button><br><br>
+    </div>
+
+    <br>
+    <center>
+        <a href="sai abhyankar.html">
+            <button>Next Page</button>
+        </a>
+    </center>
+ 
+    <script>
+        var rightButtons = document.getElementsByClassName("correct");
+        for (var i = 0; i < rightButtons.length; i++) {
+            rightButtons[i].addEventListener("click", function() {
+                this.style.backgroundColor = "lightgreen";
+            });
+        }
+
+        var wrongButtons = document.getElementsByClassName("wrong");
+        for (var i = 0; i < wrongButtons.length; i++) {
+            wrongButtons[i].addEventListener("click", function() {
+                this.style.backgroundColor = "red";
+            });
+        }
+    </script>
+
+</body>
+</html>

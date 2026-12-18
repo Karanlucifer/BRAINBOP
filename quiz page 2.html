@@ -1,0 +1,148 @@
+<html>
+
+<head>
+    <title>Quiz Website - Page 2</title>
+   
+    <style>
+        body {
+            background-image: url("bg.jpg");
+            background-repeat: no-repeat;
+            background-color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin: 30px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        h2 {
+            color: green;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .container { 
+            font-size: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+        }
+
+        button {
+            background-color: lightblue;
+            padding: 8px;
+            border: 1px solid black;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Quiz Website - Page 2</h1>
+
+    <p><mark>Keep going! Answer the next 10 general knowledge questions.</mark></p>
+
+    <div class="container">
+        <h2>Question 7</h2>
+        <b><p>7. Which planet is known as the Red Planet?</p></b>
+        <button class="wrong">Venus</button><br><br>
+        <button class="correct">Mars</button><br><br>
+        <button class="wrong">Jupiter</button><br><br>
+        <button class="wrong">Saturn</button><br><br>
+
+        <h2>Question 8</h2>
+        <b><p>8. What is the National Animal of India?</p></b>
+        <button class="wrong">Lion</button><br><br>
+        <button class="wrong">Elephant</button><br><br>
+        <button class="correct">Bengal Tiger</button><br><br>
+        <button class="wrong">Peacock</button><br><br>
+
+        <h2>Question 9</h2>
+        <b><p>9. Which is the largest ocean in the world?</p></b>
+        <button class="wrong">Indian Ocean</button><br><br>
+        <button class="wrong">Atlantic Ocean</button><br><br>
+        <button class="correct">Pacific Ocean</button><br><br>
+        <button class="wrong">Arctic Ocean</button><br><br>
+
+        <h2>Question 10</h2>
+        <b><p>10. What does CPU stand for?</p></b>
+        <button class="correct">Central Processing Unit</button><br><br>
+        <button class="wrong">Computer Personal Unit</button><br><br>
+        <button class="wrong">Central Power Unit</button><br><br>
+        <button class="wrong">Control Panel Utility</button><br><br>
+
+        <h2>Question 11</h2>
+        <b><p>11. Who wrote the Indian National Anthem?</p></b>
+        <button class="wrong">Bankim Chandra Chatterjee</button><br><br>
+        <button class="correct">Rabindranath Tagore</button><br><br>
+        <button class="wrong">Sarojini Naidu</button><br><br>
+        <button class="wrong">Subhas Chandra Bose</button><br><br>
+
+        <h2>Question 12</h2>
+        <b><p>12. How many continents are there in the world?</p></b>
+        <button class="wrong">5</button><br><br>
+        <button class="wrong">6</button><br><br>
+        <button class="correct">7</button><br><br>
+        <button class="wrong">8</button><br><br>
+
+        <h2>Question 13</h2>
+        <b><p>13. Which organ pumps blood throughout the human body?</p></b>
+        <button class="wrong">Brain</button><br><br>
+        <button class="wrong">Lungs</button><br><br>
+        <button class="correct">Heart</button><br><br>
+        <button class="wrong">Liver</button><br><br>
+
+        <h2>Question 14</h2>
+        <b><p>14. What is the chemical symbol for Water?</p></b>
+        <button class="wrong">O2</button><br><br>
+        <button class="wrong">CO2</button><br><br>
+        <button class="correct">H2O</button><br><br>
+        <button class="wrong">NaCl</button><br><br>
+
+        <h2>Question 15</h2>
+        <b><p>15. Which festival is known as the Festival of Lights in India?</p></b>
+        <button class="wrong">Holi</button><br><br>
+        <button class="wrong">Pongal</button><br><br>
+        <button class="correct">Diwali</button><br><br>
+        <button class="wrong">Onam</button><br><br>
+
+        <h2>Question 16</h2>
+        <b><p>16. Which is the fastest land animal?</p></b>
+        <button class="wrong">Lion</button><br><br>
+        <button class="correct">Cheetah</button><br><br>
+        <button class="wrong">Horse</button><br><br>
+        <button class="wrong">Leopard</button><br><br>
+    </div>
+
+    <br>
+    <center>
+        <a href="mainmenu.html">
+            <button>Back to Home</button>
+        </a>
+    </center>
+ 
+    <script>
+        var rightButtons = document.getElementsByClassName("correct");
+        for (var i = 0; i < rightButtons.length; i++) {
+            rightButtons[i].addEventListener("click", function() {
+                this.style.backgroundColor = "lightgreen";
+            });
+        }
+
+        var wrongButtons = document.getElementsByClassName("wrong");
+        for (var i = 0; i < wrongButtons.length; i++) {
+            wrongButtons[i].addEventListener("click", function() {
+                this.style.backgroundColor = "red";
+            });
+        }
+    </script>
+
+</body>
+</html>
